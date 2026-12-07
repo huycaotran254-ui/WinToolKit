@@ -1,11 +1,11 @@
 {
   "version": "2.7.1",
   "versionCode": 271,
-  "releaseDate": "06/12/2026",
+  "releaseDate": "07/12/2026",
   "downloadUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/download/v2.7.1/WinToolkit.exe",
   "webUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/latest",
   "fileSize": "~67.9 MB",
-  "changelog": "Phiên bản WinToolkit v2.7.1 Chính Thức:\n- Fix lỗi tự cài skype",
+  "changelog": "Phiên bản WinToolkit v2.7.1 Chính Thức:\n- Fix lỗi ",
   "isMandatory": true,
-  "sha256": "5D54E6809A799C3188BAF0F1E6F6B7EE949165070B9C2A58991BC58DDFB3E6CF"
+  "sha256": "815B68BCFA911323A074E38FB09572C8D5F66712DD8EEE21BEE9DB449EF6A17D"
 }
