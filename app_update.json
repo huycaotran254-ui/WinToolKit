@@ -1,11 +1,11 @@
 {
   "version": "2.7.1",
   "versionCode": 271,
-  "releaseDate": "10/12/2026",
+  "releaseDate": "12/12/2026",
   "downloadUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/download/v2.7.1/WinToolkit.exe",
   "webUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/latest",
-  "fileSize": "~67,9 MB",
+  "fileSize": "~68.1 MB",
   "changelog": "Phiên bản WinToolkit v2.7.1 Chính Thức:\nĐổi ngôn ngữ Windows và Microsoft Office nhanh gọn: Hỗ trợ tải gói ngôn ngữ chính thức từ Microsoft và chuyển đổi tức thì sang Tiếng Việt, Tiếng Anh, Nhật, Hàn, Trung mà không cần cài lại máy hay gỡ Office.\nĐổi giao diện Sáng / Tối cho Windows: Chuyển đổi nhanh chỉ với một chạm cho cả Windows đang dùng và đặt sẵn giao diện Sáng hoặc Tối ngay từ lúc cài Windows mới.\nLàm mới WinToolkit Toàn Thư: Vẽ lại giao diện sáng đẹp, viết lại toàn bộ hướng dẫn từng bước bằng tiếng Việt thuần dễ hiểu, giúp ai cũng tra cứu và làm theo được ngay.\nTối ưu giao diện và chọn ứng dụng Office: Vẽ lại khu vực Tiện ích Windows theo bố cục 2 cột có ô tìm kiếm nhanh và hiển thị đầy đủ tất cả ứng dụng trong bộ Office để người dùng tự do lựa chọn.",
   "isMandatory": true,
-  "sha256": "95E5C9025E219A8209E1CF40340EF029366BB6CDA503EF7527E59C67F79AE8FF"
+  "sha256": "A14E564A22E0265A46F82EFC3377C21064479AFF5878FB26C7C81F8AB093305D"
 }
