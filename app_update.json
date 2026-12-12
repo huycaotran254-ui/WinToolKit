@@ -7,5 +7,5 @@
   "fileSize": "~68.1 MB",
   "changelog": "Phiên bản WinToolkit v2.7.1 Chính Thức:\nĐổi ngôn ngữ Windows và Microsoft Office nhanh gọn: Hỗ trợ tải gói ngôn ngữ chính thức từ Microsoft và chuyển đổi tức thì sang Tiếng Việt, Tiếng Anh, Nhật, Hàn, Trung mà không cần cài lại máy hay gỡ Office.\nĐổi giao diện Sáng / Tối cho Windows: Chuyển đổi nhanh chỉ với một chạm cho cả Windows đang dùng và đặt sẵn giao diện Sáng hoặc Tối ngay từ lúc cài Windows mới.\nLàm mới WinToolkit Toàn Thư: Vẽ lại giao diện sáng đẹp, viết lại toàn bộ hướng dẫn từng bước bằng tiếng Việt thuần dễ hiểu, giúp ai cũng tra cứu và làm theo được ngay.\nTối ưu giao diện và chọn ứng dụng Office: Vẽ lại khu vực Tiện ích Windows theo bố cục 2 cột có ô tìm kiếm nhanh và hiển thị đầy đủ tất cả ứng dụng trong bộ Office để người dùng tự do lựa chọn.",
   "isMandatory": true,
-  "sha256": "504CDB39F83262B1694DE2D78E078A8EE9B4914A9A70AC0C668E4972E8747106"
+  "sha256": "CABEED446596BA88FC70A0090EAF86830A9484623CD8373EAB8484B41048C613"
 }
