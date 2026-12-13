@@ -1,11 +1,11 @@
 {
   "version": "2.7.1",
   "versionCode": 271,
-  "releaseDate": "12/12/2026",
+  "releaseDate": "13/12/2026",
   "downloadUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/download/v2.7.1/WinToolkit.exe",
   "webUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/latest",
-  "fileSize": "~68.1 MB",
-  "changelog": "Phiên bản WinToolkit v2.7.1 Chính Thức:\nĐổi ngôn ngữ Windows và Microsoft Office nhanh gọn: Hỗ trợ tải gói ngôn ngữ chính thức từ Microsoft và chuyển đổi tức thì sang Tiếng Việt, Tiếng Anh, Nhật, Hàn, Trung mà không cần cài lại máy hay gỡ Office.\nĐổi giao diện Sáng / Tối cho Windows: Chuyển đổi nhanh chỉ với một chạm cho cả Windows đang dùng và đặt sẵn giao diện Sáng hoặc Tối ngay từ lúc cài Windows mới.\nLàm mới WinToolkit Toàn Thư: Vẽ lại giao diện sáng đẹp, viết lại toàn bộ hướng dẫn từng bước bằng tiếng Việt thuần dễ hiểu, giúp ai cũng tra cứu và làm theo được ngay.\nTối ưu giao diện và chọn ứng dụng Office: Vẽ lại khu vực Tiện ích Windows theo bố cục 2 cột có ô tìm kiếm nhanh và hiển thị đầy đủ tất cả ứng dụng trong bộ Office để người dùng tự do lựa chọn.",
+  "fileSize": "~68.2 MB",
+  "changelog": "Phiên bản WinToolkit v2.7.1 Chính Thức:\nMới: Chuyển App Sang Máy Mới (.wtkmig) — Tự động quét toàn bộ phần mềm đang cài (Kho WinToolkit + Winget), dữ liệu cấu hình AppData (Chrome, Edge, Cốc Cốc, Firefox, Zalo PC, VS Code, Notepad++, OBS, WinRAR, WinToolkit — tự loại bỏ Cache nặng) và tùy chọn kèm bộ cài Offline AppsCache thành 1 tệp .wtkmig duy nhất; sang máy mới bấm 1 nút tự đối chiếu, tự cài hàng loạt và khôi phục dữ liệu an toàn.\nMới: Trợ Lý Kỹ Thuật AI Tích Hợp Trên App - Bong bóng chat nổi góc dưới phải ở mọi tab, học trực tiếp từ WinToolkit Toàn Thư để hướng dẫn đúng từng bước/tên mục trong phần mềm.",
   "isMandatory": true,
-  "sha256": "CABEED446596BA88FC70A0090EAF86830A9484623CD8373EAB8484B41048C613"
+  "sha256": "6307EAC03BA8B0E1078345FB54FBF799B5EC20D63DAA108B17219E3EB3117EF2"
 }
