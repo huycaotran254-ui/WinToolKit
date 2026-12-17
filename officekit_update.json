@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.0",
-    "versionCode":  10000,
-    "releaseDate":  "14/12/2026",
-    "downloadUrl":  "https://github.com/huycaotran254-ui/WinToolKit/releases/download/officekit-v1.0.0/OfficeKit.exe",
-    "webUrl":  "https://github.com/huycaotran254-ui/WinToolKit/releases/tag/officekit-v1.0.0",
-    "fileSize":  "~3.02 MB",
-    "changelog":  "OfficeKit v1.0.0 Chính Thức:\n- Tách riêng siêu nhẹ (~3.0 MB), không cần quyền Admin.\n- Tích hợp trọn bộ tiện ích Word, Excel, PowerPoint, Quản lý Đa Tab và 7 mục Sửa lỗi Office.\n- Hệ mã bản quyền riêng (OFC-...) kèm dùng thử 10 ngày tự động qua @WinToolkitBot.\n- Hỗ trợ tự động kiểm tra và cập nhật phiên bản mới ngay trong ứng dụng.",
-    "isMandatory":  false,
-    "sha256":  "195F317072FCA172AE9BAE714F5C9939A9B0CA6771CECEBC1130345EA3C75BB0"
+  "version": "1.0.0",
+  "versionCode": 10000,
+  "releaseDate": "17/12/2026",
+  "downloadUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/download/officekit-v1.0.0/OfficeKit.exe",
+  "webUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/tag/officekit-v1.0.0",
+  "fileSize": "~3.18 MB",
+  "changelog": "OfficeKit v1.0.0 Chính Thức:\n- Tách riêng siêu nhẹ (~3.0 MB), không cần quyền Admin.\n- Tích hợp trọn bộ tiện ích Word, Excel, PowerPoint, Quản lý Đa Tab và 7 mục Sửa lỗi Office.\n- Hệ mã bản quyền riêng (OFC-...) kèm dùng thử 10 ngày tự động qua @WinToolkitBot.\n- Hỗ trợ tự động kiểm tra và cập nhật phiên bản mới ngay trong ứng dụng.",
+  "isMandatory": true,
+  "sha256": "380672021A619128AD7BB5AACD6F18D7552AF52D045BBC66910476E6918F6A72"
 }
