@@ -1,11 +1,11 @@
 {
   "version": "1.1.0",
-  "versionCode": 11000,
-  "releaseDate": "18/12/2026",
+  "versionCode": 10100,
+  "releaseDate": "19/12/2026",
   "downloadUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/download/officekit-v1.1.0/OfficeKit.exe",
   "webUrl": "https://github.com/huycaotran254-ui/WinToolKit/releases/tag/officekit-v1.1.0",
-  "fileSize": "~7.75 MB",
-  "changelog": "OfficeKit v1.0.0 Chính Thức:\n- Tách riêng siêu nhẹ (~3.0 MB), không cần quyền Admin.\n- Tích hợp trọn bộ tiện ích Word, Excel, PowerPoint, Quản lý Đa Tab và 7 mục Sửa lỗi Office.\n- Hệ mã bản quyền riêng (OFC-...) kèm dùng thử 10 ngày tự động qua @WinToolkitBot.\n- Hỗ trợ tự động kiểm tra và cập nhật phiên bản mới ngay trong ứng dụng.",
+  "fileSize": "~8.91 MB",
+  "changelog": "OfficeKit v1.1.0 chính thức ra mắt!\r\n\r\nBản cập nhật lần này tập trung nâng cấp mạnh cho giáo viên và dân văn phòng:\r\n\r\n1. Bộ 60 Trò Chơi Lớp Học ngay trên PowerPoint\r\n• Thêm 13 trò mới (Ai là triệu phú, Rung chuông vàng, Đuổi hình bắt chữ, Xem đồng hồ, Câu cá, Xúc xắc...).\r\n• Vẽ mới toàn bộ hình ảnh minh họa (tờ tiền, hộp quà, xúc xắc, cúp, nút trợ giúp, sơ đồ mầm non) kèm âm thanh và hiệu ứng mượt mà hơn.\r\n• Có sẵn 15 giao diện đẹp và cho phép tải thêm giao diện từ Internet.\r\n\r\n2. Giao diện OfficeKit gọn gàng, dễ dùng hơn\r\n• Đồng bộ icon và gộp gọn thanh công cụ dưới 1 thẻ OfficeKit trên cả Word, Excel và PowerPoint.\r\n• Thiết kế lại màn hình chính và Cài đặt với chữ lớn dễ đọc, hỗ trợ chế độ Sáng / Tối / Theo hệ thống và tự động che mã bản quyền.\r\n\r\n3. Ổn định hơn\r\n• Sửa lỗi hiển thị chữ trên giao diện nền tối, cải thiện cơ chế kích hoạt bản quyền và cập nhật tự động.\r\n\r\nTải ngay tại: https://wintoolkit.cv/officekit\n- Hệ mã bản quyền riêng (OFC-...) kèm dùng thử 10 ngày tự động qua @WinToolkitBot.\n- Hỗ trợ tự động kiểm tra và cập nhật phiên bản mới ngay trong ứng dụng.",
   "isMandatory": true,
-  "sha256": "2249919A776EAF3AAFF86FF5453B8131749041430F4A70B79FA8FB3FACA7A7C7"
+  "sha256": "33AFA81185AAB20166CFD1722D4743CF98163B3DD9BA6A72A4E2DD7F74452078"
 }
